@@ -1,0 +1,102 @@
+fist_lagrange_distance_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (distance); restart after step 20 of 40
+fist_lagrange_distance_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (distance); restart after step 20 of 40
+fist_lagrange_coordination_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (coordination); restart after step 20 of 40
+fist_lagrange_coordination_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (coordination); restart after step 20 of 40
+fist_lagrange_angle_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (angle); restart after step 20 of 40
+fist_lagrange_angle_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (angle); restart after step 20 of 40
+fist_lagrange_torsion_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (torsion); restart after step 20 of 40
+fist_lagrange_torsion_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (torsion); restart after step 20 of 40
+fist_lagrange_distance_angle_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, 2 variables (distance, angle); restart after step 20 of 40
+fist_lagrange_distance_angle_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, 2 variables (distance, angle); restart after step 20 of 40
+fist_lagrange_distance_coordination_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, 2 variables (distance, coordination); restart after step 20 of 40
+fist_lagrange_distance_coordination_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, 2 variables (distance, coordination); restart after step 20 of 40
+fist_lagrange_distance_restart7_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (distance); restart after step 7 of 40
+fist_lagrange_distance_restart7_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (distance); restart after step 7 of 40
+fist_lagrange_distance_restart10_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (distance); restart after step 10 of 40
+fist_lagrange_distance_restart10_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (distance); restart after step 10 of 40
+fist_lagrange_distance_restart11_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (distance); restart after step 11 of 40
+fist_lagrange_distance_restart11_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (distance); restart after step 11 of 40
+fist_lagrange_distance_restart21_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (distance); restart after step 21 of 40
+fist_lagrange_distance_restart21_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (distance); restart after step 21 of 40
+fist_lagrange_distance_restart33_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (distance); restart after step 33 of 40
+fist_lagrange_distance_restart33_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (distance); restart after step 33 of 40
+fist_lagrange_distance_angle_restart10_n1 | LAGRANGE | 1 | extended Lagrangian, 2 variables (distance, angle); restart after step 10 of 40
+fist_lagrange_distance_angle_restart10_n2 | LAGRANGE | 2 | extended Lagrangian, 2 variables (distance, angle); restart after step 10 of 40
+fist_lagrange_distance_angle_restart11_n1 | LAGRANGE | 1 | extended Lagrangian, 2 variables (distance, angle); restart after step 11 of 40
+fist_lagrange_distance_angle_restart11_n2 | LAGRANGE | 2 | extended Lagrangian, 2 variables (distance, angle); restart after step 11 of 40
+fist_lagrange_distance_first_hill_after_restart_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, hills every 30 steps (none before the restart); restart after step 20 of 40
+fist_lagrange_distance_first_hill_after_restart_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, hills every 30 steps (none before the restart); restart after step 20 of 40
+fist_lagrange_distance_no_hills_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, no hills (DO_HILLS F); restart after step 20 of 40
+fist_lagrange_distance_no_hills_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, no hills (DO_HILLS F); restart after step 20 of 40
+fist_lagrange_distance_slow_growth_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, hills grown slowly (SLOW_GROWTH); restart after step 20 of 40
+fist_lagrange_distance_slow_growth_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, hills grown slowly (SLOW_GROWTH); restart after step 20 of 40
+fist_lagrange_distance_min_disp_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, hill when the variable moved by MIN_DISP; restart after step 20 of 40
+fist_lagrange_distance_min_disp_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, hill when the variable moved by MIN_DISP; restart after step 20 of 40
+fist_lagrange_distance_wall_quadratic_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, quadratic wall; restart after step 20 of 40
+fist_lagrange_distance_wall_quadratic_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, quadratic wall; restart after step 20 of 40
+fist_lagrange_distance_wall_quartic_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, quartic wall; restart after step 20 of 40
+fist_lagrange_distance_wall_quartic_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, quartic wall; restart after step 20 of 40
+fist_lagrange_distance_wall_gaussian_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, gaussian wall; restart after step 20 of 40
+fist_lagrange_distance_wall_gaussian_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, gaussian wall; restart after step 20 of 40
+fist_lagrange_distance_wall_reflective_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, reflective wall; restart after step 20 of 40
+fist_lagrange_distance_wall_reflective_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, reflective wall; restart after step 20 of 40
+fist_lagrange_distance_wall_reflective_restart18_n1 | LAGRANGE | 1 | extended Lagrangian, distance, reflective wall; restart after step 18 of 40
+fist_lagrange_distance_wall_reflective_restart18_n2 | LAGRANGE | 2 | extended Lagrangian, distance, reflective wall; restart after step 18 of 40
+fist_lagrange_distance_wall_reflective_restart19_n1 | LAGRANGE | 1 | extended Lagrangian, distance, reflective wall; restart after step 19 of 40
+fist_lagrange_distance_wall_reflective_restart19_n2 | LAGRANGE | 2 | extended Lagrangian, distance, reflective wall; restart after step 19 of 40
+fist_lagrange_distance_temp_tol_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, temperature of the extended variable rescaled (TEMP_TOL 20); restart after step 20 of 40
+fist_lagrange_distance_temp_tol_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, temperature of the extended variable rescaled (TEMP_TOL 20); restart after step 20 of 40
+fist_lagrange_distance_temp_tol_restart11_n1 | LAGRANGE | 1 | extended Lagrangian, distance, temperature of the extended variable rescaled (TEMP_TOL 20); restart after step 11 of 40
+fist_lagrange_distance_temp_tol_restart11_n2 | LAGRANGE | 2 | extended Lagrangian, distance, temperature of the extended variable rescaled (TEMP_TOL 20); restart after step 11 of 40
+fist_lagrange_distance_angle_temp_tol_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance and angle, temperature of the extended variables rescaled (TEMP_TOL 20); restart after step 20 of 40
+fist_lagrange_distance_angle_temp_tol_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance and angle, temperature of the extended variables rescaled (TEMP_TOL 20); restart after step 20 of 40
+fist_lagrange_distance_nvt_nose_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, MD ensemble nvt_nose; restart after step 20 of 40
+fist_lagrange_distance_nvt_nose_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, MD ensemble nvt_nose; restart after step 20 of 40
+fist_lagrange_distance_npt_i_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, MD ensemble npt_i; restart after step 20 of 40
+fist_lagrange_distance_npt_i_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, MD ensemble npt_i; restart after step 20 of 40
+fist_lagrange_distance_langevin_ensemble_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, MD ensemble langevin_ensemble; restart after step 20 of 40
+fist_lagrange_distance_langevin_ensemble_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, MD ensemble langevin_ensemble; restart after step 20 of 40
+fist_lagrange_distance_two_walkers_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, walker 1 of 2 (walker 2 has finished its 40 steps before); restart after step 20 of 40
+fist_lagrange_distance_two_walkers_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, walker 1 of 2 (walker 2 has finished its 40 steps before); restart after step 20 of 40
+fist_plain_distance_restart20_n1 | control | 1 | metadynamics without LAGRANGE, distance; restart after step 20 of 40
+fist_plain_distance_restart20_n2 | control | 2 | metadynamics without LAGRANGE, distance; restart after step 20 of 40
+fist_plain_distance_restart11_n1 | control | 1 | metadynamics without LAGRANGE, distance; restart after step 11 of 40
+fist_plain_distance_restart11_n2 | control | 2 | metadynamics without LAGRANGE, distance; restart after step 11 of 40
+fist_plain_distance_angle_restart20_n1 | control | 1 | metadynamics without LAGRANGE, distance and angle; restart after step 20 of 40
+fist_plain_distance_angle_restart20_n2 | control | 2 | metadynamics without LAGRANGE, distance and angle; restart after step 20 of 40
+fist_well_tempered_distance_restart20_n1 | control | 1 | well-tempered metadynamics without LAGRANGE, distance; restart after step 20 of 40
+fist_well_tempered_distance_restart20_n2 | control | 2 | well-tempered metadynamics without LAGRANGE, distance; restart after step 20 of 40
+fist_plain_distance_wall_quadratic_restart20_n1 | control | 1 | metadynamics without LAGRANGE, distance, quadratic wall; restart after step 20 of 40
+fist_plain_distance_wall_quadratic_restart20_n2 | control | 2 | metadynamics without LAGRANGE, distance, quadratic wall; restart after step 20 of 40
+fist_plain_distance_wall_reflective_restart20_n1 | control | 1 | metadynamics without LAGRANGE, distance, reflective wall; restart after step 20 of 40
+fist_plain_distance_wall_reflective_restart20_n2 | control | 2 | metadynamics without LAGRANGE, distance, reflective wall; restart after step 20 of 40
+fist_plain_distance_wall_reflective_restart23_n1 | control | 1 | metadynamics without LAGRANGE, distance, reflective wall; restart after step 23 of 40
+fist_plain_distance_wall_reflective_restart23_n2 | control | 2 | metadynamics without LAGRANGE, distance, reflective wall; restart after step 23 of 40
+fist_plain_distance_wall_reflective_restart24_n1 | control | 1 | metadynamics without LAGRANGE, distance, reflective wall; restart after step 24 of 40
+fist_plain_distance_wall_reflective_restart24_n2 | control | 2 | metadynamics without LAGRANGE, distance, reflective wall; restart after step 24 of 40
+fist_plain_distance_nvt_nose_restart20_n1 | control | 1 | metadynamics without LAGRANGE, distance, MD ensemble nvt_nose; restart after step 20 of 40
+fist_plain_distance_nvt_nose_restart20_n2 | control | 2 | metadynamics without LAGRANGE, distance, MD ensemble nvt_nose; restart after step 20 of 40
+fist_plain_distance_npt_i_restart20_n1 | control | 1 | metadynamics without LAGRANGE, distance, MD ensemble npt_i; restart after step 20 of 40
+fist_plain_distance_npt_i_restart20_n2 | control | 2 | metadynamics without LAGRANGE, distance, MD ensemble npt_i; restart after step 20 of 40
+fist_plain_distance_langevin_ensemble_restart20_n1 | control | 1 | metadynamics without LAGRANGE, distance, MD ensemble langevin_ensemble; restart after step 20 of 40
+fist_plain_distance_langevin_ensemble_restart20_n2 | control | 2 | metadynamics without LAGRANGE, distance, MD ensemble langevin_ensemble; restart after step 20 of 40
+fist_plain_distance_two_walkers_restart20_n1 | control | 1 | metadynamics without LAGRANGE, distance, walker 1 of 2; restart after step 20 of 40
+fist_plain_distance_two_walkers_restart20_n2 | control | 2 | metadynamics without LAGRANGE, distance, walker 1 of 2; restart after step 20 of 40
+fist_lagrange_distance_langevin_extended_variable_restart20_n1 | LAGRANGE with LANGEVIN | 1 | extended Lagrangian, distance, Langevin thermostat on the extended variable (LANGEVIN T), MD ensemble nvt_nose; restart after step 20 of 40
+fist_lagrange_distance_langevin_extended_variable_restart20_n2 | LAGRANGE with LANGEVIN | 2 | extended Lagrangian, distance, Langevin thermostat on the extended variable (LANGEVIN T), MD ensemble nvt_nose; restart after step 20 of 40
+xtb_lagrange_distance_restart10_n1 | LAGRANGE | 1 | GFN1-xTB, extended Lagrangian, distance; restart after step 10 of 20
+xtb_lagrange_distance_restart10_n2 | LAGRANGE | 2 | GFN1-xTB, extended Lagrangian, distance; restart after step 10 of 20
+xtb_plain_distance_restart10_n1 | control | 1 | GFN1-xTB, metadynamics without LAGRANGE, distance; restart after step 10 of 20
+xtb_plain_distance_restart10_n2 | control | 2 | GFN1-xTB, metadynamics without LAGRANGE, distance; restart after step 10 of 20
+fist_lagrange_distance_angle_torsion_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, 3 variables (distance, angle, torsion); restart after step 20 of 40
+fist_lagrange_distance_angle_torsion_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, 3 variables (distance, angle, torsion); restart after step 20 of 40
+fist_lagrange_distance_restart1_n1 | LAGRANGE | 1 | extended Lagrangian, 1 variable (distance); restart after step 1 of 40
+fist_lagrange_distance_restart1_n2 | LAGRANGE | 2 | extended Lagrangian, 1 variable (distance); restart after step 1 of 40
+fist_lagrange_distance_wall_reflective_temp_tol_restart21_n1 | LAGRANGE | 1 | extended Lagrangian, distance, reflective wall and temperature of the extended variable rescaled (TEMP_TOL 20); restart after step 21 of 40
+fist_lagrange_distance_wall_reflective_temp_tol_restart21_n2 | LAGRANGE | 2 | extended Lagrangian, distance, reflective wall and temperature of the extended variable rescaled (TEMP_TOL 20); restart after step 21 of 40
+fist_lagrange_distance_two_restarts_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, a second restart after step 10; restart after step 20 of 40
+fist_lagrange_distance_two_restarts_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, a second restart after step 10; restart after step 20 of 40
+fist_lagrange_distance_restart_file_as_input_restart20_n1 | LAGRANGE | 1 | extended Lagrangian, distance, the restart file itself is the input of the second part (no EXT_RESTART); restart after step 20 of 40
+fist_lagrange_distance_restart_file_as_input_restart20_n2 | LAGRANGE | 2 | extended Lagrangian, distance, the restart file itself is the input of the second part (no EXT_RESTART); restart after step 20 of 40
+fist_lagrange_distance_reftraj_restart20_n1 | LAGRANGE with REFTRAJ | 1 | extended Lagrangian, distance, along a given trajectory (ENSEMBLE REFTRAJ); restart after step 20 of 40
+fist_lagrange_distance_reftraj_restart20_n2 | LAGRANGE with REFTRAJ | 2 | extended Lagrangian, distance, along a given trajectory (ENSEMBLE REFTRAJ); restart after step 20 of 40
